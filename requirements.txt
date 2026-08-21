@@ -1,0 +1,7 @@
+## Machine Learning Libraries
+pandas
+numpy
+seaborn
+matplotlib
+scikit-learn
+-e .
